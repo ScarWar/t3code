@@ -12037,6 +12037,18 @@
   "3a02a2fef4bc8115": "Aktywność",
   "2e3883e61e916493": "obraz",
   "ba2e438fdf4bed98": "Wywołania narzędzi",
+  "50afe6811d267db9": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Pracuje ", ["count"], " agent"],
+        "other": ["Pracuje ", ["count"], " agentów"],
+        "few": ["Pracuje ", ["count"], " agentów"],
+        "many": ["Pracuje ", ["count"], " agentów"]
+      }
+    ]
+  ],
   "f4863adc6ba72b82": "Skrypt konfiguracji",
   "573cc24c455d486e": [
     "Konfiguracja w tle nadal działa: ",
